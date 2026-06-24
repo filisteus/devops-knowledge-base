@@ -1,0 +1,199 @@
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+.env/
+.ropeproject/
+*.pyc
+*.pyo
+.pytest_cache/
+*.mypy_cache/
+*.dmypy.json
+dmypy.json
+.coverage
+htmlcov/
+
+# ============================================
+# Ansible
+# ============================================
+*.retry
+ansible/playbooks/*.retry
+inventory/*.retry
+collections/ansible_collections/
+*.tar.gz
+*.vault
+roles/**/files/*.rpm
+roles/**/files/*.deb
+roles/**/files/*.tar.gz
+!requirements.yml
+!requirements.txt
+ansible.cfg.bak
+
+# ============================================
+# Terraform
+# ============================================
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# ============================================
+# Docker
+# ============================================
+.docker/
+docker-compose.override.yml
+*.dockerfile
+!Dockerfile
+!Dockerfile.*
+.dockerignore
+*.tar
+*.tgz
+docker-compose.yml.bak
+
+# ============================================
+# Kubernetes / K3s
+# ============================================
+kubeconfig
+kubeconfig-*
+*.kubeconfig
+.kube/
+k3s.yaml
+admin.conf
+*.kube
+
+# ============================================
+# Markdown / Documentation
+# ============================================
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.bak
+*.backup
+node_modules/
+
+# ============================================
+# Security & Credentials - NAO COMMITAR
+# ============================================
+.env
+.env.*
+*.pem
+*.key
+*.keyring
+*.cert
+*.crt
+*.csr
+*.jks
+*.p12
+*.pfx
+*.keystore
+*.truststore
+credentials
+credentials.json
+*.cred
+*.credential
+secrets/
+secret/
+vault/
+*.vault
+id_rsa
+id_rsa.pub
+id_dsa
+*.priv
+private_key*
+
+# ============================================
+# SSH
+# ============================================
+.ssh/
+known_hosts
+authorized_keys
+config.ssh
+ssh_config
+
+# ============================================
+# AWS
+# ============================================
+.aws/
+aws-credentials
+aws_keys
+*.pem
+ec2-*.pem
+
+# ============================================
+# GitLab / Git
+# ============================================
+*.token
+*.pat
+access_token*
+*.gl-token
+*.github-token
+
+# ============================================
+# Logs
+# ============================================
+*.log
+/logs/
+logs/
+
+# ============================================
+# IDE / Editor
+# ============================================
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+.vs/
+.settings/
+.project
+.classpath
+*.code-workspace
+
+# ============================================
+# OS / System
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ============================================
+# Sensitive Configuration Patterns
+# ============================================
+*password*
+*secret*
+*credential*
+*token*
+*key.json
+*service-account*
+*sa.json
+*.enc
+*.encrypted
+*.gpg
+*.asc
+!*.md
